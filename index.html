@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Сузір'я для Ані</title>
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<meta property="og:title" content="Тут дещо для тебе">
+<meta property="og:description" content="Відкрий і торкнись зірок">
+<meta property="og:image" content="https://olegkol11.github.io/suziria/img/preview.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700&family=Caveat:wght@500;700&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#fff4e6;--red:#d62f45;--paper:#fffaf3;--dark:#2b2230}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:#0f3340 linear-gradient(#0c2b37,#1f5361 45%,#8a7f8b 70%,#eba99d 88%);color:var(--ink);font:500 17px/1.45 Alegreya,Georgia,serif;overflow:hidden;position:relative;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.go{min-height:46px;padding:8px 24px;border-radius:30px;background:var(--red);color:#fff;font-weight:700;font-size:18px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+header{position:relative;z-index:3;text-align:center;padding:max(20px,2.6vh) 16px 0}
+h1{margin:0;font-size:clamp(32px,5.2vh,50px);line-height:1.05;font-weight:700;text-wrap:balance}
+header p{margin:6px 0 0;font-size:17px}
+#sky{position:relative;z-index:3;width:min(88vw,50vh,540px);aspect-ratio:1/.92;margin:1.5vh auto 0}
+#sky svg.l{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#sky path.h{fill:none;stroke:#fff1cf;stroke-width:1.6;stroke-dasharray:1;stroke-dashoffset:1;vector-effect:none;opacity:.85}
+.done #sky path.h{transition:stroke-dashoffset 2.4s 1.3s ease-in-out;stroke-dashoffset:0}
+.s{position:absolute;width:56px;height:56px;margin:-28px;display:grid;place-items:center;transition:left 1.5s cubic-bezier(.5,0,.2,1),top 1.5s cubic-bezier(.5,0,.2,1)}
+.s svg{width:40px;height:40px;animation:tw 2.8s infinite ease-in-out;animation-delay:calc(var(--i)*-.63s);filter:drop-shadow(0 0 7px #ffe9b0)}
+.s img{position:absolute;width:52px;height:52px;border-radius:50%;border:3px solid var(--paper);transform:scale(0);transition:transform .5s cubic-bezier(.3,1.6,.5,1)}
+.s.on img{transform:none}.s.on svg{display:none}
+@keyframes tw{50%{transform:scale(.68) rotate(12deg)}}
+#mid{position:absolute;left:50%;top:51%;transform:translate(-50%,-50%);width:62%;text-align:center;visibility:hidden;opacity:0;transition:opacity 1s 2.8s}
+.done #mid{visibility:visible;opacity:1}
+#mid b{display:block;font-size:clamp(46px,8.4vh,76px);line-height:.9}
+#mid span{display:block;margin:0 0 8px;font-size:18px}
+</style>
+<header><h1 id="t">Аню, торкнись зірок</h1><p id="c" aria-live="polite">За кожною сховалось щось наше</p></header>
+<main id="sky"><svg class="l" viewBox="0 0 300 276" aria-hidden="true"><path class="h" pathLength="1"/></svg>
+<div id="mid"><b id="d"></b><span id="dw"></span><button class="go" id="lb">Твій лист</button></div></main>
+<style>
+#scene{position:absolute;inset:auto 0 0;height:min(36vh,400px);z-index:2}
+#scene>svg{position:absolute}
+.hill{left:0;bottom:0;width:100%;height:78%}
+.moon{left:50%;bottom:24%;height:74%;aspect-ratio:1;border-radius:50%;transform:translateX(-50%);position:absolute;background:radial-gradient(circle at 38% 32%,#fff6df,#ffdcb8)}
+.snow{left:0;bottom:0;width:100%;height:28%}
+#cats{position:absolute;left:50%;bottom:0;height:100%;aspect-ratio:320/270;transform:translateX(-50%)}
+#cats svg{width:100%;height:100%;overflow:visible;display:block}
+.hd{transform-box:fill-box;transform-origin:50% 100%;animation:nod 5s infinite ease-in-out}
+.hd.b{animation-name:nod2}
+@keyframes nod{50%{transform:rotate(5deg)}}@keyframes nod2{50%{transform:rotate(-5deg)}}
+.heart{position:absolute;z-index:4;width:26px;left:50%;bottom:30vh;animation:up 2.2s forwards ease-out;pointer-events:none}
+@keyframes up{from{transform:translate(-50%,0) scale(.3)}30%{opacity:1}to{transform:translate(var(--x),-26vh) scale(1.2);opacity:0}}
+.f{position:absolute;top:-12px;border-radius:50%;background:#fff;z-index:1;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(var(--x),105vh)}}
+</style>
+<div id="scene">
+<svg class="hill" viewBox="0 0 800 220" preserveAspectRatio="none" aria-hidden="true"><path fill="#c98f94" d="M0 90Q120 20 260 80T520 70T800 60V220H0Z"/></svg>
+<div class="moon"></div>
+<svg class="hill" viewBox="0 0 800 220" preserveAspectRatio="none" aria-hidden="true"><path fill="#5d5f73" d="M0 120Q100 90 230 150T560 150T800 100V220H0Z"/><path fill="#454a60" d="M0 170L14 128L28 168L46 110L66 168L84 134L102 172L124 144L146 176V220H0ZM800 160L786 112L768 160L750 126L732 166L712 136L692 170L672 148L654 178V220H800Z"/></svg>
+<svg class="snow" viewBox="0 0 800 76" preserveAspectRatio="none" aria-hidden="true"><path fill="#f4efee" d="M0 22Q200-4 400 2T800 20V76H0Z"/><path fill="#d9cfd8" d="M0 52Q220 28 420 44T800 46V76H0Z"/></svg>
+<button id="cats" aria-label="Погладити котів"><svg viewBox="0 0 320 270">
+<g fill="#2b2230"><path d="M66 204C54 150 84 112 118 110C154 112 170 152 164 204Z"/><g class="hd"><path d="M88 84L86 40Q104 46 116 60Q126 57 136 60Q150 46 162 46L156 88Q152 120 122 120T88 84Z"/><path fill="#5b4256" d="M94 62L93 51Q100 54 106 61ZM153 64L155 55Q149 57 144 63Z"/></g></g>
+<path d="M66 204C54 150 84 112 118 110C88 122 76 160 84 204Z" fill="#46384c"/>
+<path fill="#e08a4a" d="M158 204C152 156 174 128 204 126C238 128 256 160 250 204Z"/><path fill="#c46d31" d="M204 126C238 128 256 160 250 204H232C236 166 226 138 204 126Z"/>
+<g stroke="#a95523" stroke-width="5" stroke-linecap="round"><path d="M204 154V192M192 160L186 158M192 174L185 173M216 160L222 158M216 174L223 173"/></g>
+<g class="hd b"><path fill="#e08a4a" d="M164 104L158 66Q172 68 182 79Q192 76 202 78Q212 66 226 64L224 102Q220 134 194 134T164 104Z"/><path fill="#ffc9a3" d="M167 83L165 74Q172 76 177 82ZM218 82L219 72Q213 75 208 80Z"/><path d="M193 80V94M183 83L184 93M203 82L202 92" stroke="#a95523" stroke-width="4.5" stroke-linecap="round"/></g>
+<g fill="none" stroke-linecap="round"><path stroke="#a81f35" stroke-width="20" d="M92 121Q128 138 162 128Q196 146 230 137"/><path stroke="#d62f45" stroke-width="15" d="M92 119Q128 136 162 126Q196 144 230 135"/></g>
+<path fill="#d62f45" d="M222 138L238 136L252 180L232 186Z"/><path stroke="#fff4e6" stroke-width="4" d="M229 166L246 161M227 157L243 152"/><path stroke="#a81f35" stroke-width="3" stroke-linecap="round" d="M234 186L236 194M241 184L244 192M248 182L251 189"/>
+<g fill="none" stroke-linecap="round" stroke-width="14"><path stroke="#2b2230" d="M116 200C84 196 88 232 152 254"/><path stroke="#e08a4a" d="M204 200C238 196 232 232 168 254"/><path stroke="#fff4e6" d="M146 252L152 254"/><path stroke="#fff4e6" d="M174 252L168 254"/></g>
+</svg></button></div>
+<style>
+dialog{border:0;padding:0;margin:auto;background:var(--paper);color:var(--dark);max-height:94vh;overflow:auto;box-shadow:0 24px 60px #0008}
+dialog::backdrop{background:#071a22cc}
+#ph{width:fit-content;max-width:min(90vw,560px);padding:12px 12px 16px;transform:rotate(var(--r,-2deg));overflow:hidden}
+#ph[open]{animation:pop .5s cubic-bezier(.3,1.4,.5,1)}
+@keyframes pop{from{transform:scale(.2) rotate(-14deg);opacity:0}}
+#ph img{display:block;max-width:100%;max-height:60vh;margin:auto}
+#ph p{font:700 27px/1.1 Caveat,cursive;text-align:center;margin:14px auto;max-width:17em;text-wrap:balance}
+dialog .go{display:block;margin:auto}
+#lt{width:min(90vw,480px);padding:26px 24px 22px;font:500 clamp(20px,3.2vh,24px)/1.25 Caveat,cursive}
+#lt[open]{animation:pop .5s}
+#lt p{margin:0 0 14px}#lt h2{font:700 34px/1 Caveat,cursive;margin:0 0 14px}#lt .go{font-family:Alegreya,Georgia,serif;margin-top:20px}
+</style>
+<dialog id="ph" aria-label="Фото"><img id="pi" alt=""><p id="pt"></p><button class="go" id="px">До зірок</button></dialog>
+<dialog id="lt" aria-labelledby="lh"><h2 id="lh" tabindex="-1" autofocus style="outline:0">Аню,</h2>
+<p>справжню зірку з неба я не дістану, тому ось тобі ціле сузір'я. Воно складене з нас.</p>
+<p>16 серпня ми вперше провели час удвох, а 29-го вже були разом. Між цими датами менше двох тижнів, а змінилось усе.</p>
+<p>Дякую тобі за сміх, за тепло і за те, що поруч із тобою мені добре навіть просто мовчати. Хочу ще багато таких фото. І тебе на кожному.</p>
+<p>Цілую,<br>твій Олег</p><button class="go" id="lx">Закрити</button></dialog>
+<script>
+{
+const $=i=>document.getElementById(i),sky=$('sky');
+// Підписи: порядок, у якому вони відкриваються
+const P=[
+['Агент 001 і агент 002. Завдання: не розлучатись.','Вечірнє селфі удвох'],
+['Головний номер концерту був не на сцені.','Поцілунок під дощем на концерті'],
+['Одна рука для понтів, друга для тебе. Друга важливіша.','Селфі у дзеркалі в обіймах'],
+['Якщо загублюсь, шукай мене на іншому кінці цієї руки.','Ми тримаємось за руки, на зап\'ястках браслети'],
+['Троянди зів\'яли. Цей поцілунок досі свіжий.','Аня цілує Олега в щоку, у руках білі троянди'],
+['Провіднице, нам ще одне коло, будь ласка.','Поцілунок у щоку в потязі'],
+['Тут я заблукав. Шукати мене не треба.','Анині зелені очі'],
+['Лавка на двох. Решта світу постоїть.','Удвох на лавці'],
+['Хтось мружиться від сонця, а хтось від щастя.','Сонячне селфі на траві'],
+['Якщо спитають, як виглядає «кохаю», я покажу це фото.','Дивимось одне на одного при свічках']];
+const H=[[50,21],[68,5],[89,9],[98,32],[80,62],[50,92],[20,62],[2,32],[11,9],[32,5]];
+const R=[[46,34],[74,10],[93,27],[71,46],[90,66],[58,78],[27,86],[8,60],[18,30],[30,6]];
+const star='<svg viewBox="0 0 40 40" aria-hidden="true"><path fill="#fff1c4" d="M20 0Q22 18 40 20Q22 22 20 40Q18 22 0 20Q18 18 20 0Z"/></svg>';
+let n=0;
+document.querySelector('.h').setAttribute('d','M'+H.map(([x,y])=>x*3+' '+(y*2.76).toFixed(1)).join('L')+'Z');
+const place=(b,[x,y])=>{b.style.left=x+'%';b.style.top=y+'%'};
+const bs=R.map((p,i)=>{const b=document.createElement('button');b.className='s';b.style.setProperty('--i',i);b.setAttribute('aria-label','Зірка '+(i+1));b.innerHTML=star;place(b,p);sky.append(b);
+ b.onclick=()=>{let k=b.dataset.k;if(k===undefined){k=b.dataset.k=n++;const m=new Image;m.src='img/t'+k+'.jpg';m.alt='';b.append(m);b.setAttribute('aria-label',P[k][1])}
+  show(+k,b)};return b});
+const show=(k,b)=>{$('pi').src='img/'+k+'.jpg';$('pi').alt=P[k][1];$('pt').textContent=P[k][0];$('ph').style.setProperty('--r',(k%2?1.6:-1.8)+'deg');$('px').textContent=n<10?'До зірок':'Закрити';$('ph').showModal();$('ph').b=b};
+$('ph').addEventListener('close',()=>{const b=$('ph').b;if(b)setTimeout(()=>b.classList.add('on'),60);
+ if(n<10)$('c').textContent='Знайдено '+n+' з 10';else if(!document.body.classList.contains('done'))setTimeout(fin,700)});
+const fin=()=>{document.body.classList.add('done');bs.forEach((b,i)=>place(b,H[i]));$('t').textContent="Наше сузір'я";$('c').textContent='А тепер погладь котів';setTimeout(love,3200)};
+const now=new Date,d=Math.round((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(2025,7,29))/864e5);
+const w=d%10==1&&d%100!=11?'день':[2,3,4].includes(d%10)&&![12,13,14].includes(d%100)?'дні':'днів';
+$('d').textContent=d;$('dw').textContent=w+' разом';
+const love=()=>{for(let i=0;i<9;i++)setTimeout(()=>{const e=document.createElement('div');e.className='heart';e.style.setProperty('--x',(Math.random()*240-130)+'px');e.innerHTML='<svg viewBox="0 0 24 22"><path fill="#d62f45" stroke="#fff4e6" stroke-width="1.5" d="M12 21C-6 9 4-3 12 5C20-3 30 9 12 21Z"/></svg>';document.body.append(e);setTimeout(()=>e.remove(),2300)},i*110)};
+$('cats').onclick=love;
+$('px').onclick=()=>$('ph').close();$('lx').onclick=()=>$('lt').close();$('lb').onclick=()=>$('lt').showModal();
+for(const q of[$('ph'),$('lt')])q.onclick=e=>{if(e.target===q){const r=q.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)q.close()}};
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)for(let i=0;i<26;i++){const f=document.createElement('i'),s=2+Math.random()*4;f.className='f';f.style.cssText=`width:${s}px;height:${s}px;left:${Math.random()*100}%;opacity:${.35+Math.random()*.5};--x:${Math.random()*80-40}px;animation-duration:${9+Math.random()*10}s;animation-delay:-${Math.random()*19}s`;document.body.append(f)}
+addEventListener('load',()=>P.forEach((_,i)=>{new Image().src='img/'+i+'.jpg'}));
+}
+</script></body></html>
